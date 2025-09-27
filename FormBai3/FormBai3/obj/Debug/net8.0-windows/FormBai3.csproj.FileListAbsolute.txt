@@ -1,0 +1,17 @@
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\bin\Debug\net8.0-windows\FormBai3.exe
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\bin\Debug\net8.0-windows\FormBai3.deps.json
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\bin\Debug\net8.0-windows\FormBai3.runtimeconfig.json
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\bin\Debug\net8.0-windows\FormBai3.dll
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\bin\Debug\net8.0-windows\FormBai3.pdb
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\FormBai3.Form1.resources
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\FormBai3.csproj.GenerateResource.cache
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\FormBai3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\FormBai3.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\FormBai3.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\FormBai3.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\FormBai3.sourcelink.json
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\FormBai3.dll
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\refint\FormBai3.dll
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\FormBai3.pdb
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\FormBai3.genruntimeconfig.cache
+C:\Users\admin\OneDrive\Desktop\LTNC\repos\FormBai3\FormBai3\obj\Debug\net8.0-windows\ref\FormBai3.dll
